@@ -1,0 +1,25 @@
+{
+  "title": "Explicit Mutually Orthogonal Latin Squares Improving Located Lower Bounds at Eight Orders (Including N(1255) >= 23)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-30",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "description": "Explicit, independently verified constructions of mutually orthogonal Latin squares (MOLS) at eight finite orders: N(508) >= 12, N(558) >= 9, N(651) >= 15, N(745) >= 17, N(869) >= 23, N(931) >= 25, N(949) >= 14, and N(1255) >= 23. Each construction improves the best lower bounds we located as of 30 December 2026 relative to the 2007 Handbook Table III.3.87 plus later published updates (Dinitz, Miller et al. 2024, Rosin 2026, de Messieres 2026, Gupta 2026, Jamarlli 2026, truth-mines 2026). The method itself is known: Bose-Shrikhande-Parker pairwise balanced design (PBD) filling of monomial-orbit subsets of Desarguesian projective planes PG(2, q), following Rosin (arXiv:2611.16299, Section 15) and de Messieres (Zenodo 25495888). The contribution consists solely of the eight explicit verified point sets, PBD decompositions, and full cell-by-cell orthogonality verification covering 237,922 lines, 1,240 square pairs, and 1,079,743,882 ordered pairs. Direct checks of the complete tables of de Messieres (Zenodo 25495888, 42 orders) and Gupta (Zenodo 25544198, 32 orders), as well as Jamarlli/erdos-results (Problem #724, 119 orders) and tomato414941/truth-mines (PRs 95, 206, 250, 33 orders), confirmed zero overlap across all eight orders.",
+  "keywords": [
+    "mutually orthogonal Latin squares",
+    "MOLS",
+    "pairwise balanced design",
+    "projective plane",
+    "combinatorial designs",
+    "Bose-Shrikhande-Parker",
+    "explicit verification"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng"
+}

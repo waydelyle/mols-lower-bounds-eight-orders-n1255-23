@@ -1,0 +1,11 @@
+# Compiled binaries and temporary verification outputs
+*.bin
+*.o
+*.out
+__pycache__/
+*.py[cod]
+.DS_Store
+build
+decode
+verify
+search

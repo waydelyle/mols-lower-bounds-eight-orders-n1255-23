@@ -1,0 +1,7 @@
+# Prior matches to de Messieres (Zenodo 25495888), excluded from the 8 new lower bounds.
+# Retained solely as independent reproductions.
+424 11 11 25 8 16627176 0 179 1 0 0 1
+807 21 21 32 2 2147450848 0 0 1 1 0 0
+1177 21 21 43 9 4293073517688 0 7 3 0 0 1
+1261 23 23 43 2 3769754152374 0 3 1 0 0 1
+1441 24 24 49 12 236796123766116 0 4095 1 0 0 1
